@@ -1,6 +1,7 @@
 # KVStorage (C++20, TTL, sorted scans, GoogleTest)
 
 ## Build & run
+
 ```bash
 cmake -S . -B build
 cmake --build build -j
